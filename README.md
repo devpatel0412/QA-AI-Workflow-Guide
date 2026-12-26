@@ -2,7 +2,7 @@
 
 A complete, AI-agnostic QA playbook and Master Prompt designed to work with **any modern AI** (**Gemini, ChatGPT, Claude, Microsoft Copilot, DeepSeek**, etc.) — giving you Senior QA Engineer-level test cases, forensic CSV/recording bug audits, honest defect filtering, and developer-ready 1-to-1 arrow-only bug attachments.
 
-> **Companion File:** Upload [QA\_Test\_Cases\_and\_Bug\_Report\_Template.xlsx](https://www.google.com/search?q=.%2FQA_Test_Cases_and_Bug_Report_Template.xlsx) alongside this guide in your GitHub repository so anyone on your team has the exact customized 10-column Test Cases + 8-column Bug Report + Auto-Summary workbook ready to use.
+> **Companion File:** Download [`QA_Test_Cases_and_Bug_Report_Template.xlsx`](./QA_Test_Cases_and_Bug_Report_Template.xlsx) from this repository so anyone on your team has the exact customized 10-column Test Cases + 8-column Bug Report + Auto-Summary workbook ready to use.
 
 ---
 
