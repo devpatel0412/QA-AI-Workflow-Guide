@@ -1,4 +1,4 @@
-# QA Engineer AI Workflow Guide & Master Prompt
+# QA Engineer AI Workflow Guide & Prompt
 
 A complete, AI-agnostic QA playbook and Master Prompt designed to work with **any modern AI** (**Gemini, ChatGPT, Claude, Microsoft Copilot, DeepSeek**, etc.) — giving you Senior QA Engineer-level test cases, forensic CSV/recording bug audits, honest defect filtering, and developer-ready 1-to-1 arrow-only bug attachments.
 
