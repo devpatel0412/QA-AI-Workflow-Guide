@@ -89,6 +89,8 @@ After covering 100% of explicit acceptance criteria, proactively think like an e
   - **Logical Flow**: Order test cases in natural user journey sequence (Access/Permissions → Listing/UI/Defaults → Search/Filter/Sort/Pagination → Create → Edit → View/Detail → Status Toggle/Delete → Exports/Logs → Edge Cases).
   - **Preserve History**: When updating an existing workbook, never overwrite or delete existing tabs, formatting, or prior test history.
 
+  - **STRICT SINGLE-SHEET-PER-MODULE RULE**: Put ALL functionalities of one module (Access/Permissions, Listing/Search/Filter, Create/Validations, Edit/View/Delete, Exports/Audit Logs, Edge Cases) inside **ONE single sheet** for that module. **NEVER** create separate sheets for each functionality or sub-story — separate them inside the same sheet using merged `A:J` section banners (`#C9DAF8` fill, bold black text) with continuous `TC_001, TC_002, ...` numbering.
+  
 ---
 
 ### 4. FORENSIC BUG AUDITING, HONESTY GATE & 8-COLUMN BUG REPORT
@@ -179,8 +181,6 @@ Before signing off on a sprint or release, run one final Senior QA stress-test p
 
 > *"Based on the user story, our executed test cases, and the defects we already uncovered, what remaining high-risk edge cases (masking, concurrency, timezone, filter resets, quotas, or CSV integrity) should I test next to make `<Feature Name>` production-ready?"*
 
-- **STRICT SINGLE-SHEET-PER-MODULE RULE**: Put ALL functionalities of one module (Access/Permissions, Listing/Search/Filter, Create/Validations, Edit/View/Delete, Exports/Audit Logs, Edge Cases) inside **ONE single sheet** for that module. **NEVER** create separate sheets for each functionality or sub-story — separate them inside the same sheet using merged `A:J` section banners (`#C9DAF8` fill, bold black text) with continuous `TC_001, TC_002, ...` numbering.
-  
 ---
 
 ## 4. Quick Reference: Format & Quality Standards
